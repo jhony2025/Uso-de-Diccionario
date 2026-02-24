@@ -13,7 +13,7 @@ El programa utiliza la estructura de datos Dictionary<string, string> como eleme
 
 El sistema permite traducir frases completas y agregar nuevas palabras dinámicamente al diccionario.
 
-Objetivo
+# Objetivo
 
 Desarrollar una aplicación que:
 
@@ -27,11 +27,11 @@ Incluya un menú interactivo en consola.
 
 Implemente control básico de flujo mediante estructuras condicionales y repetitivas.
 
-Tecnologías Utilizadas
+# Tecnologías Utilizadas
 
-Lenguaje: C#
+# Lenguaje: C#
 
-Plataforma: .NET SDK
+# Plataforma: .NET SDK
 
 Editor: Visual Studio Code
 
@@ -51,7 +51,7 @@ Asociación directa entre palabra en inglés y su traducción.
 
 Inserción dinámica mediante el método Add().
 
-Funcionamiento del Programa
+# Funcionamiento del Programa
 
 El sistema presenta un menú interactivo en consola, el cual permite al usuario seleccionar una opción.
 
@@ -61,9 +61,9 @@ El sistema presenta un menú interactivo en consola, el cual permite al usuario 
 0. Salir
 Seleccione una opción:
 
-Opción 1 – Traducir una frase
+# Opción 1 – Traducir una frase
 
-El usuario ingresa una frase.
+# El usuario ingresa una frase.
 
 El programa divide la frase en palabras usando Split(" ").
 
@@ -73,7 +73,7 @@ Solo se traducen las palabras registradas.
 
 Las palabras no encontradas permanecen iguales.
 
-Ejemplo:
+# Ejemplo:
 
 Entrada:
 
@@ -83,7 +83,7 @@ Salida:
 
 tiempo and vida in the mundo
 
-Opción 2 – Agregar palabras al diccionario
+# Opción 2 – Agregar palabras al diccionario
 
 El usuario ingresa una palabra en inglés.
 
@@ -95,11 +95,11 @@ Si no existe, la agrega mediante:
 
 diccionario.Add(ingles, espanol);
 
-Opción 0 – Salir
+# Opción 0 – Salir
 
 Finaliza la ejecución del programa.
 
-Lógica del Menú
+# Lógica del Menú
 
 El menú funciona mediante un ciclo do-while, el cual permite que el sistema se ejecute repetidamente hasta que el usuario seleccione la opción 0.
 
@@ -112,11 +112,11 @@ do
 
 Esto garantiza que el programa sea interactivo.
 
- Cómo Ejecutar el Proyecto
+# Cómo Ejecutar el Proyecto
 
 Abrir terminal en la carpeta del proyecto.
 
-Ejecutar:
+# Ejecutar:
 
 dotnet run
 
@@ -124,18 +124,18 @@ Evidencias
 
 El proyecto incluye capturas de pantalla donde se demuestra:
 
-Ejecución del menú.
+# Ejecución del menú.
 
-Traducción de frases.
+# Traducción de frases.
 
-Inserción de nuevas palabras.
+# Inserción de nuevas palabras.
 
 Funcionamiento correcto del programa.
 
-Conclusión
+# Conclusión
 
 El uso del diccionario como estructura de datos permite una búsqueda eficiente y organizada de información. Este proyecto demuestra cómo aplicar estructuras de datos en un entorno práctico, fortaleciendo la comprensión de programación orientada a objetos y manipulación de colecciones en C#.
 
 Atta. Johnny Vera 
-Universidad Estatal Amazónica (UEA)
-CARRERA TECNOLOGÍA DE INFORMACIÓN
+## Universidad Estatal Amazónica (UEA)
+## CARRERA TECNOLOGÍA DE INFORMACIÓN
